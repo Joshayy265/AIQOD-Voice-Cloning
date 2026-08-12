@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Generated audio
+user_voice_sample.wav
+recorded_audio.wav
+generated_voice*.wav
+generated_voice*.mp3
+generated_voice*.ogg
+
+# Model cache
+tts_models/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Media (demo videos live in GitHub Releases)
+*.mp4
+*.mov
